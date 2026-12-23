@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aesir_recorder",
+  "version": "${version}",
+  "name": "AesirRecorder",
+  "description": "F8 video kaydi, CPU x264, istege bagli sistem sesi ve REC gostergesi.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.aesir.recorder.AesirRecorder"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "aesir_recorder.mixins.json"
+  ]
+}
